@@ -15,7 +15,7 @@ Catch the Square is a 2D arcade game developed in Python using Pygame. Players c
 - **Dynamic Yellow Squares:** Yellow squares move diagonally and reverse their horizontal direction halfway down the screen.
 - **Persistent High Scores:** The highest score is saved locally and retained between sessions.
 - **Restart and Reset:** Players can restart after Game Over or reset during gameplay.
-
+- **Difficulty Levels:** Players can select difficulty level
 ## Technologies Used
 
 - Python
@@ -100,12 +100,13 @@ The local virtual environment and high-score files are excluded from version con
 - Sound effects and background music.
 - Improved animations and visual effects.
 - Additional obstacles and power-ups.
-- Difficulty selection and level progression.
 - Mobile-compatible controls.
 - Standalone application packaging.
 
 ## Version History
-
+### v1.2.0
+- Added different levels of difficulty
+  
 ### v1.1.0
 - Added rare yellow squares with random power-ups.
 - Implemented progressive paddle shrinking.
