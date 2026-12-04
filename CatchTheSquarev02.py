@@ -40,7 +40,7 @@ yellow_turned = False
 upgrade_message = ""   
 upgrade_message_until = 0
 YELLOW_UNLOCK_SCORE = 20
-YELLOW_SPAWN_CHANCE = 0.5
+YELLOW_SPAWN_CHANCE = 0.04
 YELLOW_FALL_SPEED = 2.5
 YELLOW_HORIZONTAL_SPEED = 2.0
 
