@@ -60,7 +60,7 @@ python -m pip install -r requirements.txt
 ## Running the Game
 
 ```bash
-python CatchTheSquarev02.py
+python CatchTheSquarev03.py
 ```
 
 ## Controls
